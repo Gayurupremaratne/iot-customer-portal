@@ -1,0 +1,30 @@
+export interface UnitActivity {
+  _id: string;
+  unitId: string;
+  mode: string;
+  status: string;
+  power: number;
+  avgTemp: number;
+  setTemp: number;
+  override: string;
+  supplyTemp: number;
+  outsideTemp: number;
+  outsideHumid: number;
+  kwHours: number;
+  avgHumid: number;
+  hostname: string;
+  createdAt: string;
+  supplyTemperature: number;
+  setTemperature: number;
+  currentTemperature: number;
+  isOverride: boolean;
+  demand_managed: boolean;
+  demand_managed_relay_type: string;
+  is_cut_event: boolean;
+  cut_event_type: string;
+  cut_event_temp: number;
+  tstatEui: string;
+  temperatureControlStatus: string;
+  ductEui: string;
+  humidity: number;
+}

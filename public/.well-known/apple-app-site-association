@@ -1,0 +1,30 @@
+{
+  "applinks": {
+    "details": [
+      {
+        "appIDs": [
+          "L87GC9P7NB.com.saveenergysystems.tekman",
+          "L87GC9P7NB.com.saveenergysystems.portalmobile"
+        ],
+        "components": [
+          {
+            "/": "*",
+            "comment": "Matches all routes"
+          }
+        ]
+      }
+    ]
+  },
+  "activitycontinuation": {
+    "apps": [
+      "L87GC9P7NB.com.saveenergysystems.tekman",
+      "L87GC9P7NB.com.saveenergysystems.portalmobile"
+    ]
+  },
+  "webcredentials": {
+    "apps": [
+      "L87GC9P7NB.com.saveenergysystems.tekman",
+      "L87GC9P7NB.com.saveenergysystems.portalmobile"
+    ]
+  }
+}

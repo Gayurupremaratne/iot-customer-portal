@@ -1,0 +1,32 @@
+[
+    {
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "com.saveenergysystems.tekman",
+        "sha256_cert_fingerprints": [
+          "BE:FA:0D:39:95:16:1A:74:DE:53:93:F8:67:47:35:E5:FE:23:39:E8:14:28:9F:63:E1:C6:BC:21:91:3B:45:32"
+        ]
+      }
+    },
+    {
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "com.saveenergysystems.tekman",
+        "sha256_cert_fingerprints":
+          ["4E:91:A8:A9:11:BD:D4:64:05:A6:0F:A6:53:FE:D1:36:2F:7A:C6:70:7C:A9:4C:16:7D:46:65:94:86:55:7C:48"]
+      }
+    },
+    {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.saveenergysystems.portalmobile",
+      "sha256_cert_fingerprints": [
+        "B5:CD:B1:BC:F7:CC:D6:29:DC:4A:A0:FD:6A:A8:88:BD:77:66:12:B2:68:35:A5:D6:42:D8:B9:4E:9C:06:D2:6A"
+      ]
+    }
+  }
+  ]
+  
